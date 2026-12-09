@@ -11,7 +11,7 @@
     "overview:data": "node scripts/build-overview-data.mjs"
   },
   "dependencies": {
-    "viem": "^2.21.0"
+    "viem": "^2.58.10"
   },
   "devDependencies": {
     "@types/node": "^22.0.0",
